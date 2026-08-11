@@ -1,0 +1,24 @@
+{
+  "name": "reactbasic",
+  "version": "1.0.0",
+  "description": "\"Learning React\"",
+
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sandeep0815/React.git"
+  },
+  "author": "Sandeep kumar",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sandeep0815/React/issues"
+  },
+  "homepage": "https://github.com/sandeep0815/React#readme",
+  "dependencies": {
+    "parcel": "^2.16.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}
