@@ -1,0 +1,7 @@
+hey this is the test file to test the ssh remote git clone and from remote to the local 
+via ssh 
+the public key  will be set in my github account
+and private key i have 
+now git clone and giving the ssh url easy clone the repo of the remote to local 
+but now we want ot edit or modified the local repo and push to the same remote repo
+throught we easily modify the folder of the local then easily git push origin master 
